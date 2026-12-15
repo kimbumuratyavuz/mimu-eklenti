@@ -1,10 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-2f8f4f56368bd9e5e1960151cec74079566ba45a9e2ccd27a58c685716fd8ac5",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+        "fileHash": "sha256-30ee830e39b1e0d8def977c75bd9efb0d90e62e4bd810bbe567816bd03c682dc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
-        "fileSize": 132749,
+        "fileSize": 132329,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,14 +13,13 @@
         "tvTypes": [
             "Movie",
             "TvSeries",
-            "Anime",
-            "Documentary"
+            "Anime"
         ],
-        "version": 12001,
-        "internalName": "CehennemPaket",
-        "description": "1 siteli paket: Hdfilmcehennemi",
-        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/CehennemPaket.cs3",
-        "name": "CehennemPaket"
+        "version": 12002,
+        "internalName": "FilmMakinesi",
+        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FilmMakinesi.cs3",
+        "name": "FilmMakinesi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
