@@ -10,7 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/kimbumuratyavu
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/manifest.json`
 
 ## Siteler
-- **FilmMakinesi** — https://filmmakinesi.to
 - **FilmMakinesi** — https://filmdozu.net
-- **Hdfilmcehennemi** — https://www.hdfilmcehennemi.nl
 
+## Paketler
+- **film**: filmmakinesi2
