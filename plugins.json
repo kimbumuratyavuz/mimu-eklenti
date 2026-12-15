@@ -1,10 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
-        "fileHash": "sha256-30ee830e39b1e0d8def977c75bd9efb0d90e62e4bd810bbe567816bd03c682dc",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
+        "fileHash": "sha256-81ef8021d3d2fdbeabd55fe3d38dde69c2fd8f2d963fb2391a0f74a6cfc90711",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
-        "fileSize": 132329,
+        "fileSize": 132810,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -17,16 +17,16 @@
         ],
         "version": 12002,
         "internalName": "FilmMakinesi",
-        "description": "FilmMakinesi (filmmakinesi.to) \u2014 P\u00eavek ile \u00fcretildi",
+        "description": "FilmMakinesi (filmdozu.net) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-5a24c4f0e0716ee996278968113c5cd73e845e052e5b9ff3c4256b9612d529c2",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
+        "fileHash": "sha256-4964c99697db4050d71d82f3243fee268a1031877c002f0cd509d498f769dbfb",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
-        "fileSize": 132774,
+        "fileSize": 132786,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -35,13 +35,12 @@
         "tvTypes": [
             "Movie",
             "TvSeries",
-            "Anime",
-            "Documentary"
+            "Anime"
         ],
-        "version": 12005,
-        "internalName": "Hdfilmcehennemi",
-        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/Hdfilmcehennemi.cs3",
-        "name": "Hdfilmcehennemi"
+        "version": 12001,
+        "internalName": "FilmPaket",
+        "description": "1 siteli paket: FilmMakinesi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FilmPaket.cs3",
+        "name": "FilmPaket"
     }
 ]
