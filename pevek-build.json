@@ -1,12 +1,13 @@
 {
-  "builtAt": "2026-12-15T16:28:05.795Z",
+  "builtAt": "2026-12-15T16:32:18.704Z",
   "repo": "kimbumuratyavuz/mimu-eklenti",
-  "sites": 2,
+  "sites": 3,
   "bundles": 0,
   "cloudstreamModules": [
     "FilmMakinesi",
+    "FilmMakinesi2",
     "Hdfilmcehennemi"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 3,
   "errors": []
 }
