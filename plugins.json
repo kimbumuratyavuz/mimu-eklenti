@@ -1,1 +1,48 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-2f8f4f56368bd9e5e1960151cec74079566ba45a9e2ccd27a58c685716fd8ac5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132749,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12001,
+        "internalName": "CehennemPaket",
+        "description": "1 siteli paket: Hdfilmcehennemi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/CehennemPaket.cs3",
+        "name": "CehennemPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-5a24c4f0e0716ee996278968113c5cd73e845e052e5b9ff3c4256b9612d529c2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132774,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12005,
+        "internalName": "Hdfilmcehennemi",
+        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    }
+]
