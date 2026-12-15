@@ -1,0 +1,8 @@
+{
+  "name": "Mimu Eklenti",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/plugins.json"
+  ]
+}
