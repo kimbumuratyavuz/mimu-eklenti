@@ -62,5 +62,26 @@
         "description": "HdFilmCehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/HdFilmCehennemi.cs3",
         "name": "HdFilmCehennemi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+        "fileHash": "sha256-abeaeb7e38e09d36915f0a6e53bf96bbc1dbcdb6e718c2e7705afecaca5369c1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132777,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Hdfilmcehennemi2",
+        "description": "Hdfilmcehennemi (setfilmizle.ltd) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/Hdfilmcehennemi2.cs3",
+        "name": "Hdfilmcehennemi2"
     }
 ]
