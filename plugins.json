@@ -41,5 +41,26 @@
         "description": "FullHdFilm\u0130zlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FullHdFilmIzlesene.cs3",
         "name": "FullHdFilmIzlesene"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-6a9849184e91d795378c05a4d39092a9d23b9ec3eccc58b47b959b3b307f6730",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132749,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "HdFilmCehennemi",
+        "description": "HdFilmCehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/HdFilmCehennemi.cs3",
+        "name": "HdFilmCehennemi"
     }
 ]
