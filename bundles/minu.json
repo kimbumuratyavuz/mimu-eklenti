@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "minu",
+  "name": "Minu",
+  "sites": [
+    "dizifab",
+    "dizigom",
+    "dizipal",
+    "dizitime",
+    "filmmakinesi2",
+    "filmmodu",
+    "fullhdfilmizlesene",
+    "hdfilmcehennemi",
+    "sinemacc",
+    "sinemakolik"
+  ],
+  "version": 1
+}

@@ -20,3 +20,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - HdFilmCehennemi — https://www.hdfilmcehennemi.nl
 - Sinemacc — https://sinemacc.com
 - Sinemakolik — https://sinemakolik.com
+
+## Paketler
+- Minu: dizifab, dizigom, dizipal, dizitime, filmmakinesi2, filmmodu, fullhdfilmizlesene, hdfilmcehennemi, sinemacc, sinemakolik
