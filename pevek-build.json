@@ -1,15 +1,16 @@
 {
-  "builtAt": "2026-12-16T02:32:46.896Z",
+  "builtAt": "2026-12-16T02:36:10.301Z",
   "repo": "kimbumuratyavuz/mimu-eklenti",
-  "sites": 5,
+  "sites": 6,
   "bundles": 0,
   "cloudstreamModules": [
     "FilmMakinesi",
     "Filmmodu",
     "FullHdFilmIzlesene",
     "HdFilmCehennemi",
-    "Sinemacc"
+    "Sinemacc",
+    "Sinemakolik"
   ],
-  "nuvioProviders": 5,
+  "nuvioProviders": 6,
   "errors": []
 }

@@ -15,4 +15,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumurat
 - **FullHdFilmİzlesene** — https://www.fullhdfilmizlesene.now
 - **HdFilmCehennemi** — https://www.hdfilmcehennemi.nl
 - **Sinemacc** — https://sinemacc.com
+- **Sinemakolik** — https://sinemakolik.com
 
