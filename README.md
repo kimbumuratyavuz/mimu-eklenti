@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/kimbumuratyavu
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/manifest.json`
 
 ## Siteler
+- **DiziFab** — https://dizifab.com
 - **Dizipal** — https://ddizipal.biz
 - **FilmMakinesi** — https://filmdozu.net
 - **Filmmodu** — https://filmmodu.cc
