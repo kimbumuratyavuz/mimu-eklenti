@@ -13,5 +13,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumurat
 - **FilmMakinesi** — https://filmdozu.net
 - **FullHdFilmİzlesene** — https://www.fullhdfilmizlesene.now
 - **HdFilmCehennemi** — https://www.hdfilmcehennemi.nl
-- **Hdfilmcehennemi** — https://www.setfilmizle.ltd
 
