@@ -9,6 +9,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/manifest.json`
 
-## Siteler (2)
-- FilmMakinesi — https://filmmakinesi.to
+## Siteler (1)
 - FilmMakinesi — https://filmdozu.net
