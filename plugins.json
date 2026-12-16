@@ -20,27 +20,5 @@
         "description": "FilmMakinesi (filmdozu.net) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
-        "fileHash": "sha256-4964c99697db4050d71d82f3243fee268a1031877c002f0cd509d498f769dbfb",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
-        "fileSize": 132786,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "mimu"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime"
-        ],
-        "version": 12001,
-        "internalName": "FilmPaket",
-        "description": "1 siteli paket: FilmMakinesi",
-        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FilmPaket.cs3",
-        "name": "FilmPaket"
     }
 ]
