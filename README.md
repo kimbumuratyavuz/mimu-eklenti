@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumurat
 
 ## Siteler
 - **FilmMakinesi** — https://filmdozu.net
+- **Filmmodu** — https://filmmodu.cc
 - **FullHdFilmİzlesene** — https://www.fullhdfilmizlesene.now
 - **HdFilmCehennemi** — https://www.hdfilmcehennemi.nl
 - **Sinemacc** — https://sinemacc.com
