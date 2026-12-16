@@ -47,6 +47,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizitime",
+      "name": "Dizitime",
+      "description": "dizitime.co — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "mimu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizitime.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizitime.co&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "filmmakinesi2",
       "name": "FilmMakinesi",
       "description": "filmdozu.net — Pêvek ile üretildi",
