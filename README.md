@@ -12,5 +12,3 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumurat
 ## Siteler
 - **FilmMakinesi** — https://filmdozu.net
 
-## Paketler
-- **film**: filmmakinesi2
