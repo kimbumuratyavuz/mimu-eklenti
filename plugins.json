@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizipal.biz&sz=128",
+        "fileHash": "sha256-97959ba4a75d8184cf5b15da992d94ce2b8a61be7172c64208e9303b52d280b5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132328,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Dizipal",
+        "description": "Dizipal (ddizipal.biz) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/Dizipal.cs3",
+        "name": "Dizipal"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
         "fileHash": "sha256-81ef8021d3d2fdbeabd55fe3d38dde69c2fd8f2d963fb2391a0f74a6cfc90711",
         "apiVersion": 1,
