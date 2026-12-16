@@ -9,8 +9,9 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/manifest.json`
 
-## Siteler (9)
+## Siteler (10)
 - DiziFab — https://dizifab.com
+- DiziGom — https://ddizibox.icu
 - Dizipal — https://ddizipal.biz
 - Dizitime — https://dizitime.co
 - FilmMakinesi — https://filmdozu.net
