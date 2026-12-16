@@ -40,6 +40,26 @@
         "name": "Dizipal"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizitime.co&sz=128",
+        "fileHash": "sha256-c7be361cccebb69ef14fe70958182e645c05897905b5de22f3ed485ab37ab6a0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132441,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Dizitime",
+        "description": "Dizitime (dizitime.co) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/Dizitime.cs3",
+        "name": "Dizitime"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmdozu.net&sz=128",
         "fileHash": "sha256-81ef8021d3d2fdbeabd55fe3d38dde69c2fd8f2d963fb2391a0f74a6cfc90711",
         "apiVersion": 1,
