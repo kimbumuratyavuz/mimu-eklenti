@@ -26,6 +26,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizigom",
+      "name": "DiziGom",
+      "description": "ddizibox.icu — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "mimu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizigom.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dizipal",
       "name": "Dizipal",
       "description": "ddizipal.biz — Pêvek ile üretildi",

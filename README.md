@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumurat
 
 ## Siteler
 - **DiziFab** — https://dizifab.com
+- **DiziGom** — https://ddizibox.icu
 - **Dizipal** — https://ddizipal.biz
 - **Dizitime** — https://dizitime.co
 - **FilmMakinesi** — https://filmdozu.net
@@ -20,3 +21,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kimbumurat
 - **Sinemacc** — https://sinemacc.com
 - **Sinemakolik** — https://sinemakolik.com
 
+## Paketler
+- **Minu**: dizifab, dizigom, dizipal, dizitime, filmmakinesi2, filmmodu, fullhdfilmizlesene, hdfilmcehennemi, sinemacc, sinemakolik
