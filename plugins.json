@@ -1,5 +1,25 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizifab.com&sz=128",
+        "fileHash": "sha256-0dbca931b214ccac8a688b44c51189bab9823c1bd55a600482de31d4d91e77eb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132391,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "DiziFab",
+        "description": "DiziFab (dizifab.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/DiziFab.cs3",
+        "name": "DiziFab"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizipal.biz&sz=128",
         "fileHash": "sha256-97959ba4a75d8184cf5b15da992d94ce2b8a61be7172c64208e9303b52d280b5",
         "apiVersion": 1,
