@@ -20,5 +20,26 @@
         "description": "FilmMakinesi (filmdozu.net) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FilmMakinesi.cs3",
         "name": "FilmMakinesi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=128",
+        "fileHash": "sha256-360dbb957d8e6092325560207f9d7f1750697a77114eba0b76f56bfad7374c88",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kimbumuratyavuz/mimu-eklenti",
+        "fileSize": 132608,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "mimu"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "FullHdFilmIzlesene",
+        "description": "FullHdFilm\u0130zlesene (fullhdfilmizlesene.now) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kimbumuratyavuz/mimu-eklenti/builds/FullHdFilmIzlesene.cs3",
+        "name": "FullHdFilmIzlesene"
     }
 ]
